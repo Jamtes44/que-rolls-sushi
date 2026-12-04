@@ -1,0 +1,461 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth scroll-pt-20"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QUE ROLLS SUSHI — Sushi brutal en Rancagua</title>
+  <meta name="description" content="Que Rolls Sushi: sushi brutal en Rancagua. Sushi burger, sushipleto, handrolls y rolls. Locales en Santa María 0241 y Gamero 425. Pedidos por WhatsApp.">
+  <link rel="icon" href="images/logo.jpg">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#BB171C',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#DF3531',
+        'on-primary-container': '#060606',
+        'salmon-accent': '#FF544C',
+        'secondary': '#FFB95F',
+        'on-secondary': '#472A00',
+        'secondary-container': '#EE9800',
+        'on-secondary-container': '#2A1700',
+        'tempura-gold': '#EE9800',
+        'background': '#131315',
+        'on-background': '#FFFFFF',
+        'surface': '#131315',
+        'surface-container-lowest': '#0E0E10',
+        'surface-container-low': '#1B1B1D',
+        'surface-container': '#1F1F21',
+        'surface-container-high': '#2A2A2C',
+        'surface-container-highest': '#353437',
+        'on-surface': '#FFFFFF',
+        'on-surface-variant': '#C8C6C8',
+        'outline': '#929092',
+        'outline-variant': '#303032',
+        'whatsapp': '#25D366',
+        'on-whatsapp': '#072E14',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Archivo"', 'sans-serif'],
+        'headline': ['"Archivo"', 'sans-serif'],
+        'title': ['"Archivo"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Archivo"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '900' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&amp;family=Commissioner:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Header fijo -->
+    <header class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#inicio" class="flex items-center gap-gutter-md shrink-0">
+          <img src="images/logo.jpg" alt="Logo QUE ROLLS SUSHI" loading="eager" class="w-12 h-12 rounded-full object-cover border border-outline-variant">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg uppercase text-on-surface leading-none" data-design-text-token="title-lg">QUE ROLLS</span>
+            <span class="font-label text-label-sm uppercase text-salmon-accent" data-design-text-token="label-sm">SUSHI RANCAGUA</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#sushi-burger" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Sushi Burger</a>
+          <a href="#menu" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Menú</a>
+          <a href="#locales" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Locales</a>
+          <a href="#delivery" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Delivery</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="https://wa.me/56991031629" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+            <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">Pedir por WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero dividido -->
+      <section id="inicio" class="max-w-7xl mx-auto px-gutter-xl py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary text-on-secondary px-gutter-md py-gutter-xs font-label text-label-sm uppercase">
+              <span data-design-text-token="label-sm">¿Vamos por sushi?</span>
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg uppercase text-on-surface text-balance">Sushi brutal en Rancagua</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">La sushi burger más vendida. Sushi abundante y crujiente pensado para compartir con amigos en la ciudad.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="https://wa.me/56991031629" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+                <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Pedir por WhatsApp</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#menu" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-outline-variant bg-surface-container text-on-surface px-gutter-lg py-gutter-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary">
+                <span data-design-text-token="label-lg">Ver menú</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="aspect-[3/4] w-full overflow-hidden rounded-xl bg-surface-container-low border border-outline-variant">
+              <img src="images/sushi-burger.jpg" alt="Sushi burger apanada partida mostrando arroz, palta y salmón" loading="eager" class="w-full h-full object-cover object-[50%_45%]">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sushi Burger Destacado -->
+      <section id="sushi-burger" class="bg-surface-container-low border-y border-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">Producto estrella</span>
+              <h2 class="font-display text-display-md uppercase text-on-surface text-balance" data-design-text-token="display-md">Esto es el paraíso</h2>
+            </div>
+            <div class="lg:col-span-5">
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Nuestra sushi burger apanada en panko dorado: arroz perfecto, palta cremosa y salmón fresco en cada mordida. La favorita de Rancagua para pedir en patota.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+            <div class="aspect-[4/5] md:aspect-square w-full overflow-hidden rounded-xl bg-surface-container border border-outline-variant">
+              <img src="images/sushipleto.jpg" alt="Sushipleto acevichado partido mostrando el relleno" loading="lazy" class="w-full h-full object-cover object-[50%_55%]">
+            </div>
+            <div class="aspect-[4/5] md:aspect-square w-full overflow-hidden rounded-xl bg-surface-container border border-outline-variant">
+              <img src="images/clienta.jpg" alt="Clienta sorprendida con su sushi burger" loading="lazy" class="w-full h-full object-cover object-[50%_40%]">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menú (sin precios) -->
+      <section id="menu" class="max-w-7xl mx-auto px-gutter-xl py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-salmon-accent" data-design-text-token="label-sm">Carta urbana</span>
+            <h2 class="font-display text-display-md uppercase text-on-surface text-balance" data-design-text-token="display-md">Nuestro menú</h2>
+          </div>
+          <p class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+            Porciones generosas hechas al momento. Consulta disponibilidad y variedades del día directo por WhatsApp.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-lg bg-surface-container-low border border-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/sushi-burger.jpg" alt="Sushi burger" loading="lazy" class="w-full h-full object-cover object-[50%_45%]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <header>
+                <h3 class="font-title text-title-lg uppercase text-on-surface" data-design-text-token="title-lg">Sushi Burger</h3>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Apanado dorado por fuera, arroz tibio, palta y salmón fresco por dentro. La más vendida de la casa.
+              </p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-lg bg-surface-container-low border border-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/sushipleto.jpg" alt="Sushipleto acevichado" loading="lazy" class="w-full h-full object-cover object-[50%_55%]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <header>
+                <h3 class="font-title text-title-lg uppercase text-on-surface" data-design-text-token="title-lg">Sushipleto acevichado</h3>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Formato abundante con topping acevichado fresco, palta y toque crocante para no dejar ni una miga.
+              </p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-lg bg-surface-container-low border border-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/picnic-handrolls.jpg" alt="Handrolls" loading="lazy" class="w-full h-full object-cover object-[50%_20%]">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <header>
+                <h3 class="font-title text-title-lg uppercase text-on-surface" data-design-text-token="title-lg">Handrolls</h3>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Crujientes, bien rellenos y listos para agarrar al paso o pedir varios para la mesa.
+              </p>
+            </div>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col overflow-hidden rounded-lg bg-surface-container-low border border-outline-variant transition-transform duration-state-change ease-state-change hover:-translate-y-1">
+            <div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/rolls-palta-tempura.jpg" alt="Rolls tempura y en palta" loading="lazy" class="w-full h-full object-cover object-bottom">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <header>
+                <h3 class="font-title text-title-lg uppercase text-on-surface" data-design-text-token="title-lg">Rolls tempura y en palta</h3>
+              </header>
+              <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Clásicos envueltos en palta fresca o en tempura dorado bien crocante para armar el bajón.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Delivery banda llamativa -->
+      <section id="delivery" class="bg-primary text-on-primary py-gutter-xl border-y border-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-on-primary" data-design-text-token="label-sm">Local Santa María 0241</span>
+            <h2 class="font-display text-display-md uppercase text-on-primary" data-design-text-token="display-md">Delivery disponible</h2>
+            <p class="font-body text-body-md text-on-primary" data-design-text-token="body-md">
+              Despacho desde Santa María 0241, Rancagua, de 15:00 a 01:00 hrs.
+            </p>
+          </div>
+          <a href="https://wa.me/56991031629" target="_blank" rel="noopener noreferrer" data-component-id="button-delivery" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface text-on-surface px-gutter-lg py-gutter-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-container-high shrink-0">
+            <span class="material-symbols-outlined" aria-hidden="true">delivery_dining</span>
+            <span data-design-text-token="label-lg">Pedir delivery por WhatsApp</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Clientes felices -->
+      <section id="clientes" class="max-w-7xl mx-auto px-gutter-xl py-section">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+          <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">Para compartir con amigos</span>
+          <h2 class="font-display text-display-md uppercase text-on-surface text-balance" data-design-text-token="display-md">La comunidad en Rancagua</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <div class="aspect-square overflow-hidden rounded-lg bg-surface-container-low border border-outline-variant">
+            <img src="images/clienta.jpg" alt="Amigos compartiendo sushi en QUE ROLLS SUSHI" loading="lazy" class="w-full h-full object-cover object-[50%_45%]">
+          </div>
+          <div class="aspect-square overflow-hidden rounded-lg bg-surface-container-low border border-outline-variant">
+            <img src="images/clienta-rolls.jpg" alt="Clientes felices con handrolls" loading="lazy" class="w-full h-full object-cover object-[50%_65%]">
+          </div>
+          <div class="aspect-square overflow-hidden rounded-lg bg-surface-container-low border border-outline-variant">
+            <img src="images/amigos.jpg" alt="Manos compartiendo sushi burger y rolls en palta" loading="lazy" class="w-full h-full object-cover object-bottom">
+          </div>
+        </div>
+      </section>
+
+      <!-- Dos locales -->
+      <section id="locales" class="bg-surface-container-low border-y border-outline-variant py-section">
+        <div class="max-w-7xl mx-auto px-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+            <span class="font-label text-label-sm uppercase text-salmon-accent" data-design-text-token="label-sm">Encuéntranos en Rancagua</span>
+            <h2 class="font-display text-display-md uppercase text-on-surface text-balance" data-design-text-token="display-md">Nuestros locales</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+            <!-- Local Santa María -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg rounded-lg bg-surface-container border border-outline-variant p-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-headline text-headline-md uppercase text-on-surface" data-design-text-token="headline-md">Local Santa María</h3>
+                    <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Santa María 0241, Rancagua</p>
+                  </div>
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary text-on-secondary px-gutter-md py-gutter-xs font-label text-label-sm uppercase shrink-0">
+                    <span data-design-text-token="label-sm">Con delivery</span>
+                  </span>
+                </div>
+
+                <!-- Mapa -->
+                <div class="relative aspect-[16/9] w-full overflow-hidden rounded-md bg-surface-container-lowest border border-outline-variant">
+                  <iframe title="Mapa local Santa María" src="https://maps.google.com/maps?q=Santa%20Mar%C3%ADa%200241%2C%20Rancagua%2C%20Chile&amp;z=16&amp;output=embed" class="absolute inset-0 w-full h-full border-0" style="filter: invert(0.9) hue-rotate(180deg) saturate(0.6) brightness(0.95);" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">call</span>
+                    <a href="tel:+56991031629" class="font-mono text-mono-md text-on-surface tabular-nums hover:text-salmon-accent" data-design-text-token="mono-md">+56 9 9103 1629</a>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-secondary" aria-hidden="true">schedule</span>
+                    <span class="font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">15:00 a 01:00 hrs</span>
+                  </div>
+                </div>
+              </div>
+
+              <footer>
+                <a href="https://wa.me/56991031629" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-on-primary-container">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Pedir a Santa María</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Local Gamero -->
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg rounded-lg bg-surface-container border border-outline-variant p-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-start justify-between gap-gutter-md">
+                  <div>
+                    <h3 class="font-headline text-headline-md uppercase text-on-surface" data-design-text-token="headline-md">Local Gamero</h3>
+                    <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Gamero 425, Rancagua</p>
+                  </div>
+                </div>
+
+                <!-- Mapa -->
+                <div class="relative aspect-[16/9] w-full overflow-hidden rounded-md bg-surface-container-lowest border border-outline-variant">
+                  <iframe title="Mapa local Gamero" src="https://maps.google.com/maps?q=Gamero%20425%2C%20Rancagua%2C%20Chile&amp;z=16&amp;output=embed" class="absolute inset-0 w-full h-full border-0" style="filter: invert(0.9) hue-rotate(180deg) saturate(0.6) brightness(0.95);" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-xs">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-on-surface-variant" aria-hidden="true">call</span>
+                    <a href="tel:+56931494195" class="font-mono text-mono-md text-on-surface tabular-nums hover:text-salmon-accent" data-design-text-token="mono-md">+56 9 3149 4195</a>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-secondary" aria-hidden="true">schedule</span>
+                    <span class="font-mono text-mono-md text-secondary tabular-nums" data-design-text-token="mono-md">13:00 a 20:00 hrs</span>
+                  </div>
+                </div>
+              </div>
+
+              <footer>
+                <a href="https://wa.me/56931494195" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-on-primary-container">
+                  <span class="material-symbols-outlined" aria-hidden="true">chat</span>
+                  <span data-design-text-token="label-lg">Pedir a Gamero</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Galería de Instagram -->
+      <section id="instagram" class="max-w-7xl mx-auto px-gutter-xl py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-secondary" data-design-text-token="label-sm">Instagram oficial</span>
+            <h2 class="font-display text-display-md uppercase text-on-surface" data-design-text-token="display-md">@que_rolls_sushi</h2>
+          </div>
+          <a href="https://instagram.com/que_rolls_sushi" target="_blank" rel="noopener noreferrer" data-component-id="button-instagram" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-outline-variant bg-surface-container text-on-surface px-gutter-lg py-gutter-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-container-high self-start md:self-auto">
+            <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-lg">Seguir en Instagram</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md">
+          <a href="https://instagram.com/que_rolls_sushi" target="_blank" rel="noopener noreferrer" class="aspect-square overflow-hidden rounded-md bg-surface-container-low border border-outline-variant transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+            <img src="images/ig-navidad.jpg" alt="Sushi burger partida en @que_rolls_sushi" loading="lazy" class="w-full h-full object-cover">
+          </a>
+          <a href="https://instagram.com/que_rolls_sushi" target="_blank" rel="noopener noreferrer" class="aspect-square overflow-hidden rounded-md bg-surface-container-low border border-outline-variant transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+            <img src="images/ig-amor.jpg" alt="Rolls para compartir en @que_rolls_sushi" loading="lazy" class="w-full h-full object-cover">
+          </a>
+          <a href="https://instagram.com/que_rolls_sushi" target="_blank" rel="noopener noreferrer" class="aspect-square overflow-hidden rounded-md bg-surface-container-low border border-outline-variant transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+            <img src="images/ig-rolls.jpg" alt="Rolls en palta y salmón en @que_rolls_sushi" loading="lazy" class="w-full h-full object-cover">
+          </a>
+          <a href="https://instagram.com/que_rolls_sushi" target="_blank" rel="noopener noreferrer" class="aspect-square overflow-hidden rounded-md bg-surface-container-low border border-outline-variant transition-transform duration-state-change ease-state-change hover:scale-[1.02]">
+            <img src="images/ig-handroll.jpg" alt="Handrolls tempura en @que_rolls_sushi" loading="lazy" class="w-full h-full object-cover">
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <img src="images/logo.jpg" alt="Logo QUE ROLLS SUSHI" loading="lazy" class="w-12 h-12 rounded-full object-cover border border-outline-variant">
+          <div class="flex flex-col">
+            <span class="font-headline text-title-lg uppercase text-on-surface" data-design-text-token="title-lg">QUE ROLLS SUSHI</span>
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Sushi brutal en Rancagua, Chile</span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="https://instagram.com/que_rolls_sushi" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+            Instagram @que_rolls_sushi
+          </a>
+          <a href="https://wa.me/56991031629" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+            WhatsApp Santa María
+          </a>
+          <a href="https://wa.me/56931494195" target="_blank" rel="noopener noreferrer" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">
+            WhatsApp Gamero
+          </a>
+        </div>
+
+        <p class="font-label text-label-sm text-outline" data-design-text-token="label-sm">
+          © 2026 QUE ROLLS SUSHI. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
